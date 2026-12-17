@@ -4,7 +4,7 @@ import os
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 ENV_FILE = PROJECT_ROOT / "config.env"
-load_dotenv(ENV_FILE)
+load_dotenv(ENV_FILE, override=True)
 
 
 class ConfigReader:
